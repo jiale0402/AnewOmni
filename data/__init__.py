@@ -1,6 +1,7 @@
 #!/usr/bin/python
 # -*- coding:utf-8 -*-
-from .dataset_wrapper import MixDatasetWrapper
+from .dataset_wrapper import FrozenBatchWrapper, MixDatasetWrapper
+from .source_aware_frozen import SourceAwareFrozenBatchWrapper
 from .peptide import PeptideDataset
 from .molecule import MoleculeDataset
 from .antibody import AntibodyDataset

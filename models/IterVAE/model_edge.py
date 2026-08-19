@@ -273,8 +273,15 @@ class CondIterAutoEncoderEdge(nn.Module):
                 inter_topo_edge_type[~inter_topo_edge_select_mask][:given_bond_num]
             ))
         pred_bond_logits = self.bond_type_mlp(H_t[bond_to_pred[0]] + H_t[bond_to_pred[1]]) # commutative property
-        bond_loss = F.cross_entropy(input=pred_bond_logits, target=bond_label)
-        if torch.isnan(bond_loss): bond_loss = 0.0
+        if bond_label.numel() == 0:
+            # No inter-block bond is a valid zero-contribution case.  Keep the
+            # zero connected to the graph; never hide a real non-finite CE.
+            bond_loss = pred_bond_logits.sum() * 0.0
+        else:
+            bond_loss = F.cross_entropy(
+                input=pred_bond_logits, target=bond_label)
+            if not torch.isfinite(bond_loss).item():
+                raise FloatingPointError('Non-finite inter-block bond loss')
         # TODO: maybe we need to add distance supervision on inter-block bonds
 
         # loss

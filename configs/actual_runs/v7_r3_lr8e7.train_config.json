@@ -1,0 +1,300 @@
+{
+  "all_checkpoints_retained": true,
+  "arm_id": "r3_lr8e7",
+  "checkpoint_labels": [
+    "p0",
+    "p0.25",
+    "p0.5",
+    "p0.75",
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5",
+    "p6",
+    "p7",
+    "p8",
+    "p9",
+    "p10",
+    "p11",
+    "p12",
+    "p13",
+    "p14",
+    "p15",
+    "p16",
+    "p17",
+    "p18",
+    "p19",
+    "p20"
+  ],
+  "common_start": {
+    "base_ldm": {
+      "device": 66320,
+      "inode": 382805132,
+      "path": "<DATA_ROOT>/…",
+      "sha256": "1a6e9c3495fc974aa144ab6b4c832f2b9d710a4867c3f3f02fb2c6457b0f4632",
+      "size_bytes": 576080577
+    },
+    "base_vae": {
+      "device": 66320,
+      "inode": 382805133,
+      "path": "<DATA_ROOT>/…",
+      "sha256": "d39e0b03ae6a363a9cd8f4b497a3fcbba335268cc165aa1332f896acea84614a",
+      "size_bytes": 293003344
+    },
+    "fresh_start_for_every_arm": true,
+    "model_config": {
+      "device": 66320,
+      "inode": 382477531,
+      "path": "<DATA_ROOT>/…",
+      "sha256": "728d927ff782b0edf13500fc36a52afec92e7d6b70653e5062eca6e60db01bf2",
+      "size_bytes": 3154
+    },
+    "optimizer_state_restored": false,
+    "rng_state_restored": false
+  },
+  "corrected_native_old_stream_schema": "anewomni.ldm.native_old_stream.corrected_packer.v3",
+  "early_stopping": false,
+  "family_receipt": {
+    "file_sha256": "aeb70c4c6c81526a07e9d7db5933236bb9a823387127d7284545116d3c5fdb05",
+    "path": "/experiment/control/r3_lr8e7/extension_family_receipt.json",
+    "payload_sha256": "210b47fd994bb65f0c20ff54f87ba643d22afa4c5d5604da1e0863ae25620686"
+  },
+  "gradient_clip": 10.0,
+  "learning_rate_decimal": "0.0000008",
+  "ledger": {
+    "file_sha256": "52b1d100d5883f04b852e2f66899e0db48d011ff230c09cf243568368abe630a",
+    "path": "/experiment/control/r3_lr8e7/ledgers/r3_lr8e7.json",
+    "payload_sha256": "c39dcbee612c94d0263ee2ca4d8698b15941ebbc5aa30ae7bc7fbb283d103f9e"
+  },
+  "live_training_inputs": [
+    {
+      "cluster": {
+        "device": 66320,
+        "inode": 394072209,
+        "path": "<DATA_ROOT>/…"
+      },
+      "data": {
+        "device": 66320,
+        "inode": 382313529,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "4ef9984a08017977c1f3b3186b3f0ae53ec6d7cfbc0d3156625ab5cd8fd4a7d5"
+      },
+      "index": {
+        "device": 66320,
+        "inode": 394072208,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "e01fd7fd50254bb5b56e428c0b6c7536a65596e40397e8e4c096050d854530bb"
+      },
+      "leaf_dataset_ordinal": 0,
+      "route": "biolip"
+    },
+    {
+      "cluster": {
+        "device": 66320,
+        "inode": 394072212,
+        "path": "<DATA_ROOT>/…"
+      },
+      "data": {
+        "device": 66320,
+        "inode": 382313529,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "4ef9984a08017977c1f3b3186b3f0ae53ec6d7cfbc0d3156625ab5cd8fd4a7d5"
+      },
+      "index": {
+        "device": 66320,
+        "inode": 394072211,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "13285dc4e620d775bf35e24c486ea3606a1df734e2064154aee2d11137d5836e"
+      },
+      "leaf_dataset_ordinal": 1,
+      "route": "biolip"
+    },
+    {
+      "cluster": null,
+      "data": {
+        "device": 66320,
+        "inode": 382313525,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "ed9cd90abecc8d28b17d47b9e3729fca4f9dc37806a2107d04144fccc93b2de9"
+      },
+      "index": {
+        "device": 66320,
+        "inode": 394072214,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "e73158167c035177d56324a4f2ffe2bacb669e5c8640b9e423f503e1f4e640fb"
+      },
+      "leaf_dataset_ordinal": 0,
+      "route": "peptide"
+    },
+    {
+      "cluster": {
+        "device": 66320,
+        "inode": 394072217,
+        "path": "<DATA_ROOT>/…"
+      },
+      "data": {
+        "device": 66320,
+        "inode": 381261466,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "8976ad47759abda25b535d5ba78d3cd94477a42673ee6e0b0b813d5254464db7"
+      },
+      "index": {
+        "device": 66320,
+        "inode": 394072216,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "f38b3b24da0a04bfc966a896a53e60ac8c8bb9ab93a63029d444c01d34f2009c"
+      },
+      "leaf_dataset_ordinal": 1,
+      "route": "peptide"
+    },
+    {
+      "cluster": null,
+      "data": {
+        "device": 66320,
+        "inode": 381261466,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "8976ad47759abda25b535d5ba78d3cd94477a42673ee6e0b0b813d5254464db7"
+      },
+      "index": {
+        "device": 66320,
+        "inode": 394072219,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "86833455db89cf5545cfdcd3ae49b35de1b65514a5790cd14e3880c7eb2772ff"
+      },
+      "leaf_dataset_ordinal": 2,
+      "route": "peptide"
+    },
+    {
+      "cluster": null,
+      "data": {
+        "device": 66320,
+        "inode": 382313519,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "30cf693284a06e152413557676b9d98bc7c095754ae7f3b3b5eaddd5de5c8c95"
+      },
+      "index": {
+        "device": 66320,
+        "inode": 394072221,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "531fda9cf845554ffdb9f255b105726dab7fc57a8e65550dbd0aa3fd12dc8568"
+      },
+      "leaf_dataset_ordinal": 0,
+      "route": "crossdocked_pdbbind"
+    },
+    {
+      "cluster": {
+        "device": 66320,
+        "inode": 394072224,
+        "path": "<DATA_ROOT>/…"
+      },
+      "data": {
+        "device": 66320,
+        "inode": 383263868,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "a9cf2413147830f7b564bf7cc58f48e8c09efe3bff91682347edb51de0589b0e"
+      },
+      "index": {
+        "device": 66320,
+        "inode": 394072223,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "3b602aed50813c7a6ec526c74055add3568e1af86b6a61cb6e402d6ca6812dab"
+      },
+      "leaf_dataset_ordinal": 1,
+      "route": "crossdocked_pdbbind"
+    },
+    {
+      "cluster": {
+        "device": 66320,
+        "inode": 394072227,
+        "path": "<DATA_ROOT>/…"
+      },
+      "data": {
+        "device": 66320,
+        "inode": 383198331,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "965e0a521cc9ab31d96fa5673d806b306b34f5786b02ba2793e543cd14f39835"
+      },
+      "index": {
+        "device": 66320,
+        "inode": 394072226,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "c277ed7e5f0ace99fecbe2c88272b99151e359d5bc121946ae5b5a1212e49d4a"
+      },
+      "leaf_dataset_ordinal": 2,
+      "route": "crossdocked_pdbbind"
+    },
+    {
+      "cluster": {
+        "device": 66320,
+        "inode": 394072230,
+        "path": "<DATA_ROOT>/…"
+      },
+      "data": {
+        "device": 66320,
+        "inode": 382346294,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "ee947ee25704358c34d61df2a41fb80dd10ae2fecca72bd112d78a068c02b845"
+      },
+      "index": {
+        "device": 66320,
+        "inode": 394072229,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "9d6062469a0e82e3a4bf7d243954fce616aceb88df0ccdb82c856b6f134f0eb6"
+      },
+      "leaf_dataset_ordinal": 0,
+      "route": "siu"
+    },
+    {
+      "cluster": null,
+      "data": {
+        "device": 66320,
+        "inode": 384017529,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "6362ab3441ab5d8b0625fa4c09726d395990fc0213b9e2fd72f30f142880c18d"
+      },
+      "index": {
+        "device": 66320,
+        "inode": 394072232,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "e3dc0d674848226b930cd5df7d40531ad8e8a0070754164fceb91bff2342fe86"
+      },
+      "leaf_dataset_ordinal": 0,
+      "route": "antibody"
+    },
+    {
+      "data": {
+        "device": 66320,
+        "inode": 385328458,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "41c38ef6f8d0556ace2485fe7a5f915b6ed58307b3d83558f44cdd1763a52648"
+      },
+      "leaf_dataset_ordinal": 0,
+      "route": "synthetic"
+    },
+    {
+      "index": {
+        "device": 66320,
+        "inode": 390964556,
+        "path": "<DATA_ROOT>/…",
+        "sha256": "4842d798db0c1e1441a9d70e075d7ce171d3eaf32b57f026885c85ad1c647b32"
+      },
+      "leaf_dataset_ordinal": 0,
+      "route": "synthetic"
+    }
+  ],
+  "no_skip_retry_repack_cycle_or_stale_reuse": true,
+  "precision": "fp32",
+  "producer_waits_for_validation": true,
+  "ratio_old_new": "3:1",
+  "scheduler": null,
+  "schema": "anewomni.ldm.corrected_native_multiarm_sync_producer.v1",
+  "seed": 0,
+  "shared_event_seed_independent_of_interleaving": true,
+  "validation_execution": "synchronous_same_process_same_gpu",
+  "validation_model_eval_no_grad": true,
+  "validation_rng_snapshot_restore": true,
+  "validation_wandb_run_id": "ldm-sync-train1781-v8-20260817-r3-lr8e7",
+  "wandb_and_tensorboard_enabled": true,
+  "wandb_run_id": "ldm-sync-train1781-v8-20260817-r3-lr8e7"
+}

@@ -23,9 +23,12 @@ class PeptideDataset(BaseDataset):
             specify_index: Optional[str] = None,
             cluster: Optional[str] = None,
             length_type: str = 'atom',
-            in_memory: bool = False
+            in_memory: bool = False,
+            property_sidecar_policy: str = 'auto'
         ) -> None:
-        super().__init__(mmap_dir, specify_data, specify_index, in_memory)
+        super().__init__(
+            mmap_dir, specify_data, specify_index, in_memory,
+            property_sidecar_policy)
         self.mmap_dir = mmap_dir
         self.resampler = ClusterResampler(cluster) if cluster else None  # should only be used in training!
         self.length_type = length_type
