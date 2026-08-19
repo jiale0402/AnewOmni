@@ -1,0 +1,223 @@
+{
+ "schema": "anewomni.toy_ledger.v1",
+ "ratio_definition": "old:new scheduled optimizer updates",
+ "budget_unit": "modeled_blocks",
+ "batches": [
+  {
+   "global_batch_index": 0,
+   "occurrences": [
+    {
+     "occurrence_id": "synthetic:c0:b0:d0",
+     "qualified_physical_key": "synthetic|0|AF3_0@0:1",
+     "physical_key": "AF3_0@0:1",
+     "block_count": 60
+    },
+    {
+     "occurrence_id": "synthetic:c0:b0:d1",
+     "qualified_physical_key": "synthetic|0|AF3_1@0:1",
+     "physical_key": "AF3_1@0:1",
+     "block_count": 61
+    },
+    {
+     "occurrence_id": "synthetic:c0:b0:d2",
+     "qualified_physical_key": "synthetic|0|AF3_2@0:1",
+     "physical_key": "AF3_2@0:1",
+     "block_count": 62
+    }
+   ]
+  },
+  {
+   "global_batch_index": 1,
+   "occurrences": [
+    {
+     "occurrence_id": "old:c0:b0:d0",
+     "qualified_physical_key": "old|0|SRC_0_0_0@0:1",
+     "physical_key": "SRC_0_0_0@0:1",
+     "block_count": 40
+    },
+    {
+     "occurrence_id": "old:c0:b0:d1",
+     "qualified_physical_key": "old|0|SRC_0_0_1@0:1",
+     "physical_key": "SRC_0_0_1@0:1",
+     "block_count": 41
+    }
+   ]
+  },
+  {
+   "global_batch_index": 2,
+   "occurrences": [
+    {
+     "occurrence_id": "old:c0:b1:d0",
+     "qualified_physical_key": "old|1|SRC_0_1_0@0:1",
+     "physical_key": "SRC_0_1_0@0:1",
+     "block_count": 40
+    },
+    {
+     "occurrence_id": "old:c0:b1:d1",
+     "qualified_physical_key": "old|1|SRC_0_1_1@0:1",
+     "physical_key": "SRC_0_1_1@0:1",
+     "block_count": 41
+    }
+   ]
+  },
+  {
+   "global_batch_index": 3,
+   "occurrences": [
+    {
+     "occurrence_id": "old:c0:b2:d0",
+     "qualified_physical_key": "old|2|SRC_0_2_0@0:1",
+     "physical_key": "SRC_0_2_0@0:1",
+     "block_count": 40
+    },
+    {
+     "occurrence_id": "old:c0:b2:d1",
+     "qualified_physical_key": "old|2|SRC_0_2_1@0:1",
+     "physical_key": "SRC_0_2_1@0:1",
+     "block_count": 41
+    }
+   ]
+  },
+  {
+   "global_batch_index": 4,
+   "occurrences": [
+    {
+     "occurrence_id": "old:c0:b3:d0",
+     "qualified_physical_key": "old|3|SRC_0_3_0@0:1",
+     "physical_key": "SRC_0_3_0@0:1",
+     "block_count": 40
+    },
+    {
+     "occurrence_id": "old:c0:b3:d1",
+     "qualified_physical_key": "old|3|SRC_0_3_1@0:1",
+     "physical_key": "SRC_0_3_1@0:1",
+     "block_count": 41
+    }
+   ]
+  },
+  {
+   "global_batch_index": 5,
+   "occurrences": [
+    {
+     "occurrence_id": "old:c0:b4:d0",
+     "qualified_physical_key": "old|4|SRC_0_4_0@0:1",
+     "physical_key": "SRC_0_4_0@0:1",
+     "block_count": 40
+    },
+    {
+     "occurrence_id": "old:c0:b4:d1",
+     "qualified_physical_key": "old|4|SRC_0_4_1@0:1",
+     "physical_key": "SRC_0_4_1@0:1",
+     "block_count": 41
+    }
+   ]
+  },
+  {
+   "global_batch_index": 6,
+   "occurrences": [
+    {
+     "occurrence_id": "synthetic:c1:b0:d0",
+     "qualified_physical_key": "synthetic|0|AF3_10@0:1",
+     "physical_key": "AF3_10@0:1",
+     "block_count": 60
+    },
+    {
+     "occurrence_id": "synthetic:c1:b0:d1",
+     "qualified_physical_key": "synthetic|0|AF3_11@0:1",
+     "physical_key": "AF3_11@0:1",
+     "block_count": 61
+    },
+    {
+     "occurrence_id": "synthetic:c1:b0:d2",
+     "qualified_physical_key": "synthetic|0|AF3_12@0:1",
+     "physical_key": "AF3_12@0:1",
+     "block_count": 62
+    }
+   ]
+  },
+  {
+   "global_batch_index": 7,
+   "occurrences": [
+    {
+     "occurrence_id": "old:c1:b0:d0",
+     "qualified_physical_key": "old|0|SRC_1_0_0@0:1",
+     "physical_key": "SRC_1_0_0@0:1",
+     "block_count": 40
+    },
+    {
+     "occurrence_id": "old:c1:b0:d1",
+     "qualified_physical_key": "old|0|SRC_1_0_1@0:1",
+     "physical_key": "SRC_1_0_1@0:1",
+     "block_count": 41
+    }
+   ]
+  },
+  {
+   "global_batch_index": 8,
+   "occurrences": [
+    {
+     "occurrence_id": "old:c1:b1:d0",
+     "qualified_physical_key": "old|1|SRC_1_1_0@0:1",
+     "physical_key": "SRC_1_1_0@0:1",
+     "block_count": 40
+    },
+    {
+     "occurrence_id": "old:c1:b1:d1",
+     "qualified_physical_key": "old|1|SRC_1_1_1@0:1",
+     "physical_key": "SRC_1_1_1@0:1",
+     "block_count": 41
+    }
+   ]
+  },
+  {
+   "global_batch_index": 9,
+   "occurrences": [
+    {
+     "occurrence_id": "old:c1:b2:d0",
+     "qualified_physical_key": "old|2|SRC_1_2_0@0:1",
+     "physical_key": "SRC_1_2_0@0:1",
+     "block_count": 40
+    },
+    {
+     "occurrence_id": "old:c1:b2:d1",
+     "qualified_physical_key": "old|2|SRC_1_2_1@0:1",
+     "physical_key": "SRC_1_2_1@0:1",
+     "block_count": 41
+    }
+   ]
+  },
+  {
+   "global_batch_index": 10,
+   "occurrences": [
+    {
+     "occurrence_id": "old:c1:b3:d0",
+     "qualified_physical_key": "old|3|SRC_1_3_0@0:1",
+     "physical_key": "SRC_1_3_0@0:1",
+     "block_count": 40
+    },
+    {
+     "occurrence_id": "old:c1:b3:d1",
+     "qualified_physical_key": "old|3|SRC_1_3_1@0:1",
+     "physical_key": "SRC_1_3_1@0:1",
+     "block_count": 41
+    }
+   ]
+  },
+  {
+   "global_batch_index": 11,
+   "occurrences": [
+    {
+     "occurrence_id": "old:c1:b4:d0",
+     "qualified_physical_key": "old|4|SRC_1_4_0@0:1",
+     "physical_key": "SRC_1_4_0@0:1",
+     "block_count": 40
+    },
+    {
+     "occurrence_id": "old:c1:b4:d1",
+     "qualified_physical_key": "old|4|SRC_1_4_1@0:1",
+     "physical_key": "SRC_1_4_1@0:1",
+     "block_count": 41
+    }
+   ]
+  }
+ ]
+}

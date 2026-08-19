@@ -269,19 +269,6 @@ class LDMMolDesignClean(nn.Module):
 
         return topo_embedding
 
-        # aggregate to each block
-        atom_topo_embedding = topo_embedding
-        topo_embedding = std_conserve_scatter_mean(topo_embedding, block_ids, dim=0) # [Nblock]
-
-        # set generation part to zero
-        topo_embedding = torch.where(
-            generate_mask[:, None].expand_as(topo_embedding),
-            torch.zeros_like(topo_embedding),
-            topo_embedding
-        )
-
-        return topo_embedding, atom_topo_embedding
-
     def _normalize_position(self, X, batch_ids, center_mask):
         # TODO: pass in centers from dataset, which might be better for antibody (custom center)
         centers = scatter_mean(X[center_mask], batch_ids[center_mask], dim=0, dim_size=batch_ids.max() + 1) # [bs, 3]

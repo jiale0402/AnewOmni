@@ -137,16 +137,33 @@ class MMAPProperties:
 
 class MMAPDataset(torch.utils.data.Dataset):
     
-    def __init__(self, mmap_dir: str, specify_data: Optional[str]=None, specify_index: Optional[str]=None, in_memory: bool=False) -> None:
+    def __init__(self, mmap_dir: str, specify_data: Optional[str]=None, specify_index: Optional[str]=None, in_memory: bool=False, property_sidecar_policy: str='auto') -> None:
         super().__init__()
 
         self._indexes = []
         self._properties = []
         _index_path = os.path.join(mmap_dir, 'index.txt') if specify_index is None else specify_index
+        self._index_path = os.path.realpath(_index_path)
         mmap_prop_idx = _index_path.replace('.txt', '.npy')
         mmap_prop_data = _index_path.replace('.txt', '.prop')
-        if os.path.exists(mmap_prop_idx) and os.path.exists(mmap_prop_data): prop_load_mmap = True
-        else: prop_load_mmap = False
+        self._property_sidecar_paths = (
+            os.path.realpath(mmap_prop_idx), os.path.realpath(mmap_prop_data))
+        self.property_sidecar_policy = property_sidecar_policy
+        if property_sidecar_policy == 'forbid':
+            present_sidecars = [
+                path for path in (mmap_prop_idx, mmap_prop_data)
+                if os.path.lexists(path)]
+            if present_sidecars:
+                raise ValueError(
+                    f'Formal property sidecars are forbidden: {present_sidecars}')
+            prop_load_mmap = False
+        elif property_sidecar_policy == 'auto':
+            prop_load_mmap = (
+                os.path.exists(mmap_prop_idx) and
+                os.path.exists(mmap_prop_data))
+        else:
+            raise ValueError(
+                f'Unknown property_sidecar_policy: {property_sidecar_policy}')
         with open(_index_path, 'r') as f:
             for line in f.readlines():
                 messages = line.strip().split('\t')
@@ -158,14 +175,24 @@ class MMAPDataset(torch.utils.data.Dataset):
         if prop_load_mmap: self._properties = MMAPProperties(mmap_prop_idx, mmap_prop_data)
 
         _data_path = os.path.join(mmap_dir, 'data.bin') if specify_data is None else specify_data
+        self._data_path = os.path.realpath(_data_path)
         self._data_file = open(_data_path, 'rb')
-        self._mmap = mmap.mmap(self._data_file.fileno(), 0, access=mmap.ACCESS_READ)
+        self._mmap = None
+        if os.fstat(self._data_file.fileno()).st_size > 0:
+            self._mmap = mmap.mmap(
+                self._data_file.fileno(), 0, access=mmap.ACCESS_READ)
+        elif self._indexes:
+            raise ValueError('Non-empty index cannot use a zero-byte data file')
         self.in_memory = in_memory
         self.cache = [None for _ in range(len(self._indexes))]
 
     def __del__(self):
-        self._mmap.close()
-        self._data_file.close()
+        mmap_handle = getattr(self, '_mmap', None)
+        if mmap_handle is not None:
+            mmap_handle.close()
+        data_file = getattr(self, '_data_file', None)
+        if data_file is not None:
+            data_file.close()
 
     def __len__(self):
         return len(self._indexes)
@@ -177,6 +204,8 @@ class MMAPDataset(torch.utils.data.Dataset):
         data = self.cache[idx]
         if data is None:
             _, start, end = self._indexes[idx]
+            if self._mmap is None:
+                raise RuntimeError('MMAP payload is absent for a non-empty row')
             data = decompress(self._mmap[start:end])
             if self.in_memory: self.cache[idx] = data
 

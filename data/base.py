@@ -36,9 +36,12 @@ class BaseDataset(MMAPDataset):
             mmap_dir: str,
             specify_data: Optional[str] = None,
             specify_index: Optional[str] = None,
-            in_memory: bool = False
+            in_memory: bool = False,
+            property_sidecar_policy: str = 'auto'
         ) -> None:
-        super().__init__(mmap_dir, specify_data, specify_index, in_memory)
+        super().__init__(
+            mmap_dir, specify_data, specify_index, in_memory,
+            property_sidecar_policy)
         self.mmap_dir = mmap_dir
 
     ########## Start of Overloading ##########

@@ -107,8 +107,11 @@ class IterAETrainer(Trainer): # autoregressive autoencoder trainer
 
         log_type = 'Validation' if val else 'Train'
 
+        validation_batch_size = len(batch['lengths']) if val else 1
         for key in loss_dict:
-            self.log(f'{key}/{log_type}', loss_dict[key], batch_idx, val)
+            self.log(
+                f'{key}/{log_type}', loss_dict[key], batch_idx, val,
+                batch_size=validation_batch_size)
 
         if not val:
             lr = self.optimizer.state_dict()['param_groups'][0]['lr']

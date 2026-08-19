@@ -18,8 +18,10 @@ from .file_loader import MolType
 @R.register('MoleculeDataset')
 class MoleculeDataset(PeptideDataset):
 
-    def __init__(self, mmap_dir, specify_data = None, specify_index = None, cluster = None, length_type = 'atom', sample_size = False, in_memory = False):
-        super().__init__(mmap_dir, specify_data, specify_index, cluster, length_type, in_memory)
+    def __init__(self, mmap_dir, specify_data = None, specify_index = None, cluster = None, length_type = 'atom', sample_size = False, in_memory = False, property_sidecar_policy = 'auto'):
+        super().__init__(
+            mmap_dir, specify_data, specify_index, cluster, length_type,
+            in_memory, property_sidecar_policy)
         if sample_size:
             # self.size_sampler = SizeResampler(**sample_size_opt)
             self.size_sampler = SizeSamplerByPocketSpace()
